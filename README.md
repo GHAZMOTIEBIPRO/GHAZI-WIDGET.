@@ -1,2 +1,2 @@
 # GHAZI CONTROL Ω
-Android home-screen widget. Local data engine: http://127.0.0.1:8765.
+Android widget. Install debug APK from Actions. Local Termux server: 127.0.0.1:8765. Refresh manually or approximately every 30 minutes. Trading and jobs links not configured.
